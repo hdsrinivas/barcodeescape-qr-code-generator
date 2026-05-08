@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+ allowedDevOrigins: ['192.168.101.6'],
 };
 
 export default nextConfig;
